@@ -7,4 +7,4 @@
 5. 발주-전표-작업지시 단계별 알림 및 대상설정
 6. C-Potal 상품 데이타 개별 홈페이지에 API 제공 여부  
 
- 
+ https://github.com/AndyGumdong/TodoList.wiki.git
